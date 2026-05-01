@@ -2,7 +2,7 @@ from sqlalchemy import create_engine, Column, Integer, String, Text, JSON
 from sqlalchemy.orm import declarative_base, sessionmaker
 
 # PASTE YOUR NEON URL HERE:
-DATABASE_URL = "postgresql://neondb_owner:npg_l8Fbp7Jfesma@ep-steep-shape-aon25p1s.c-2.ap-southeast-1.aws.neon.tech/neondb?sslmode=require"
+DATABASE_URL = "You key here"
 
 # Connect to the cloud!
 engine = create_engine(DATABASE_URL)
