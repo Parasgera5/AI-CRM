@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f7f9;
+  color: #333;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* --- Left Form Panel --- */
+.form-panel {
+  flex: 2;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  overflow-y: auto;
+}
+
+.form-panel h2 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  color: #1a202c;
+  margin-bottom: 24px;
+}
+
+.form-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #4a5568;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background-color: #f8fafc; /* Slight gray to show it's read-only */
+  color: #2d3748;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Remove default focus outline since they are read-only */
+input:focus, textarea:focus {
+  outline: none;
+}
+
+.follow-up-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #3182ce;
+  font-size: 0.9rem;
+}
+
+.follow-up-list li {
+  margin-bottom: 4px;
+}
+
+/* --- Right Chat Panel --- */
+.chat-panel {
+  flex: 1;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.chat-header h3 {
+  margin: 0 0 4px 0;
+  color: #2b6cb0;
+  font-size: 1.1rem;
+}
+
+.chat-header p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #718096;
+}
+
+.chat-history {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #f8fafc;
+}
+
+.message {
+  max-width: 85%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.message.ai {
+  align-self: flex-start;
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  color: #2d3748;
+}
+
+.message.user {
+  align-self: flex-end;
+  background-color: #3182ce;
+  color: white;
+}
+
+.chat-input-area {
+  padding: 16px;
+  display: flex;
+  gap: 10px;
+  border-top: 1px solid #edf2f7;
+  background: white;
+}
+
+.chat-input-area input {
+  flex: 1;
+  background-color: white;
+}
+
+.chat-input-area input:focus {
+  border-color: #3182ce;
+}
+
+.chat-input-area button {
+  padding: 0 20px;
+  background-color: #4a5568;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.chat-input-area button:hover:not(:disabled) {
+  background-color: #2d3748;
+}
+
+.chat-input-area button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
