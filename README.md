@@ -43,7 +43,6 @@ Instead of forcing field representatives to manually fill out complex, multi-pag
 ### 1. Clone the Repository
 ```bash
 git clone [https://github.com/Parasgera5/AI-CRM.git](https://github.com/Parasgera5/AI-CRM.git)
-cd your-repo-name
 
 cd crm-backend
 
